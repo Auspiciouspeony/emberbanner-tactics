@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberbanner — turn-based tactics on the burning isles</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #1d1410; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #game { width: min(100vw, 160vh); aspect-ratio: 1280 / 800; display: block; touch-action: none; cursor: pointer; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<div id="wrap">
+<canvas id="game" aria-label="Emberbanner: a turn-based tactics game. Click a hero to move on blue tiles, click a red-ringed foe to see the damage forecast, click again to strike."></canvas>
+</div>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
